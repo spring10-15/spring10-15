@@ -12,7 +12,7 @@ AI 产品经理，非编程出身。把 AI 能力落到企业业务流程里，�
 | --- | --- | --- |
 | **德扑酒馆：落袋为安** | 融合德扑、酒馆探索与撤离决策的单人游戏原型。已归档，保留可游玩的网页版。 | [在线体验](https://texas-pub.agenty.cloud/) · [源码](https://github.com/spring10-15/Texas-pub) |
 | **无限互动小说** | 从一句创意生成故事，通过连续选择推动情节。已归档，创作功能需登录。 | [网页入口](https://agenty.cloud/) · [源码](https://github.com/spring10-15/interactive-novel-web) |
-| **硬件小品 · 关东煮小摊** | SwiftUI 合成对话预览，试的是小屏硬件上陪伴该长什么样。无公开下载。 | [项目页](https://springwater.agenty.cloud/zh/#hardware-sketch) |
+| **硬件小品 · 关东煮小摊** | SwiftUI 合成对话预览，试的是小屏硬件上陪伴该长什么样。 | 暂未公开 |
 
 ## 最近在探索
 
